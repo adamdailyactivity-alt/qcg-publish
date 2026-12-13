@@ -11,13 +11,33 @@
 .content{background:linear-gradient(#070e22,#060a17);padding:74px 0 90px}.kicker{color:var(--cyan);font:11px ui-monospace,Menlo,monospace;letter-spacing:.19em;text-transform:uppercase}.sectiontitle{font-size:clamp(27px,4vw,46px);letter-spacing:-.05em;line-height:1.13;margin:9px 0 14px}.lede{max-width:770px;color:var(--muted);font-size:16px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 65px}.card{border:1px solid #315273;background:linear-gradient(135deg,#102444bd,#0b132a);border-radius:18px;padding:26px;min-height:190px}.card b{color:var(--mint);letter-spacing:.16em;font:12px ui-monospace,monospace}.card h3{margin:12px 0 10px;font-size:23px}.card p{color:var(--muted);font-size:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0 60px}.panel{border:1px solid #284768;border-radius:17px;padding:23px;background:#0c192f}.panel h3{color:var(--cyan);margin:0 0 10px}.panel p{color:var(--muted);font-size:14px}.gategrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:24px 0 32px}.gate{padding:17px 12px;border-radius:12px;background:#0c1930;border:1px solid #2d4367}.gate .n{color:var(--mint);font:11px ui-monospace,monospace}.gate h3{font-size:14px;margin:10px 0 6px}.gate small{font-size:11px;color:#a9bfd7}.actions{display:flex;gap:11px;flex-wrap:wrap}.action{display:inline-flex;align-items:center;justify-content:center;border:1px solid #4c8bac;border-radius:10px;padding:12px 18px;text-decoration:none;color:#eefcff;font-size:13px;font-weight:680;background:#152d50}.action.primary{background:linear-gradient(100deg,#257c9b,#5649bd);border-color:#8ac9f0}.notice{padding:17px 22px;border:1px solid #a3814d;background:#3023136b;border-radius:12px;color:#f5dfb7;font-size:13px;margin:30px 0}.footer{padding:28px 0 45px;border-top:1px solid #264161;color:#a6bed1;text-align:center;font-size:12px;letter-spacing:.08em}.footer strong{display:block;color:#e9f6ff;margin:7px}.footer .free{font-size:23px;letter-spacing:.22em;color:#a3fcda}
 dialog{border:1px solid #78baff;border-radius:20px;color:white;background:linear-gradient(145deg,#122745,#0b132a);width:min(510px,calc(100% - 28px));padding:30px;box-shadow:0 0 0 100vmax #020512c9,0 20px 90px #346bc044}dialog::backdrop{background:#020512b3}dialog h2{margin:5px 0 12px;font-size:30px;letter-spacing:-.04em}dialog p{color:#b5cce2}dialog .close{float:right;background:transparent;border:1px solid #5486ab;border-radius:40px;color:white;padding:6px 11px}dialog .lab{font:11px ui-monospace,monospace;color:var(--cyan);letter-spacing:.18em}dialog ul{padding-left:20px;color:#e7f6ff;font-size:14px}dialog li{margin-bottom:8px}
 @keyframes core-pulse{50%{box-shadow:0 0 48px #78e5ffd6,0 0 120px #856bff8a,inset 0 0 65px #4deeffa3}}@keyframes orbit{50%{rotate:180deg}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}@media(max-width:800px){.topnav{display:none}.tag{font-size:9px}.hero{min-height:620px}.bridge{height:400px}.terminal{width:138px;padding:9px;min-height:80px}.terminal strong{font-size:13px}.terminal.centre{left:0}.terminal.intel{right:0}.terminal.assurance{left:5%;bottom:0}.terminal.basecamp{right:5%;bottom:0}.terminal small,.terminal i{font-size:9px}.portal{top:23%;width:210px}.arch{inset:35px 0 35px}.wing{height:140px}.pilot{bottom:0;width:78px;height:75px}.cards{grid-template-columns:1fr}.two{grid-template-columns:1fr}.gategrid{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{width:min(100% - 28px,1260px)}}@media(max-width:420px){.hero h1{font-size:41px}.herohead{padding-top:23px}.bridge{height:365px}.portal{width:155px;top:23%}.terminal{width:116px}.terminal strong{font-size:11px}.terminal.centre,.terminal.intel{bottom:105px}.terminal.assurance,.terminal.basecamp{bottom:18px}.terminal small{display:none}.desk{left:14%;right:14%}.cards{margin-bottom:45px}}
+
+/* QCG ABC-first partner experience. No external data and no machine actions. */
+.abc-banner{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:6px auto 9px}
+.abc-banner strong{font-size:clamp(15px,2.4vw,24px);letter-spacing:.19em;color:#99ffe0;text-shadow:0 0 15px #38bfa781}
+.abc-banner .flank{font:10px ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#b5d8eb}
+.abc-topline{margin:0 auto 5px;color:#d6e9fa;font:11px ui-monospace,Menlo,monospace;letter-spacing:.17em}
+.stationdeck{margin:16px auto 26px;position:relative;z-index:8;display:grid;grid-template-columns:repeat(5,1fr);gap:9px;max-width:1080px}
+.stationdeck button{cursor:pointer;background:#0d2141c9;border:1px solid #4f89aa;border-radius:10px;min-height:68px;padding:10px 6px;color:#effbff;text-align:center;font-weight:700;font-size:12px;transition:background .15s,transform .15s}
+.stationdeck button:hover,.stationdeck button:focus-visible{background:#234778;transform:translateY(-3px)}
+.stationdeck span{display:block;color:#90f8d6;font:10px ui-monospace,monospace;letter-spacing:.13em;margin-bottom:4px}
+.abc-console{border:1px solid #447e92;border-radius:20px;padding:26px;margin:15px 0 24px;background:linear-gradient(145deg,#102647,#09291eaa)}
+.abc-console h3{margin:3px 0 9px;font-size:23px;letter-spacing:-.03em}
+.abc-console p{color:#b8d0e6;font-size:14px}
+.abc-buttons{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+.abc-buttons button{color:#e4f9ff;background:#0b213d;border:1px solid #4a879c;border-radius:40px;padding:10px 19px;font-weight:700}
+.abc-buttons button[aria-pressed="true"]{background:#235d60;border-color:#89ffd6;box-shadow:inset 0 0 12px #74ffc319}
+.abc-message{min-height:55px;border-left:3px solid #84ffce;padding:10px 15px;color:#e1f7fc;background:#0c213abf}
+@media(max-width:850px){.stationdeck{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.stationdeck{grid-template-columns:repeat(2,1fr)}.stationdeck button{min-height:57px}.abc-console{padding:17px}}
+
 </style></head>
 <body>
 <header class="top"><div class="wrap topin"><a class="brand" href="#bridge"><b>✦</b> QCG / MOTHERSHIP</a><nav class="topnav" aria-label="Page sections"><a href="#bridge">The Bridge</a><a href="#abc">ABC</a><a href="#launchpad">Launchpad</a><a href="#partner-view">Review</a></nav><span class="tag">PUBLIC CONCEPT · NOT LIVE</span></div></header>
 <main>
 <section class="hero" id="bridge" aria-label="Illustrative interactive Mothership Bridge">
 <div class="starfield"></div><div class="grid-horizon"></div>
-<div class="herohead wrap"><div class="eyebrow">Quantum Cybernetic Grand-Strategy</div><h1>THE <span>MOTHERSHIP</span></h1><p class="hero-sub">A sovereign bridge for human judgement, governed intelligence and enduring freedom.</p></div>
+<div class="herohead wrap"><div class="eyebrow">Quantum Cybernetic Grand-Strategy</div><div class="abc-banner"><strong>ALIGN</strong><span class="flank">·</span><strong>BALANCE</strong><span class="flank">·</span><strong>COMMUNICATE</strong></div><p class="abc-topline">QCG = ABC · IN THE FACE OF CONSTANT CHANGE · FREEDOM AT THE CENTRE</p><h1>THE <span>MOTHERSHIP</span></h1><p class="hero-sub">A sovereign bridge for human judgement, governed intelligence and enduring freedom.</p></div>
 <div class="bridge">
 <div class="arch"></div><div class="viewport"></div><div class="portal"><div class="corelabel"><small>THE SOVEREIGN CORE</small><strong>FREEDOM</strong><small>ALIGN · BALANCE · COMMUNICATE</small></div></div><div class="wing left"></div><div class="wing right"></div><div class="desk"></div><div class="pilot" aria-hidden="true"></div>
 <button type="button" class="terminal centre" data-panel="centre"><small>STATION / 001</small><strong>THE CENTRE</strong><i>Purpose · Human authority</i></button>
@@ -26,12 +46,25 @@ dialog{border:1px solid #78baff;border-radius:20px;color:white;background:linear
 <button type="button" class="terminal basecamp" data-panel="basecamp"><small>STATION / 004</small><strong>BASE CAMP</strong><i>Continuity · Launchpad</i></button>
 </div>
 <div class="hint"><b>EXPLORE THE BRIDGE:</b> Select a console to open a guided partner view</div>
-<div class="statusstrip"><span class="amber">DEMONSTRATION / SYNTHETIC VISUALS</span><span>NO CONNECTION TO LOCAL MACHINES</span><span>HUMAN AUTHORITY · OBSERVE / REVIEW</span></div>
+<div class="statusstrip"><span class="amber">PUBLIC INTERACTIVE CONCEPT / NOT LIVE</span><span>NO CONNECTION TO LOCAL MACHINES</span><span>HUMAN AUTHORITY · REVIEW ONLY</span></div><div class="stationdeck wrap" aria-label="Interactive public Mothership station deck">
+<button type="button" data-panel="alignment"><span>A / 01</span>ALIGNMENT</button>
+<button type="button" data-panel="balance"><span>B / 02</span>BALANCE</button>
+<button type="button" data-panel="communicate"><span>C / 03</span>COMMUNICATION</button>
+<button type="button" data-panel="discovery"><span>04</span>DISCOVERY</button>
+<button type="button" data-panel="thoughtlines"><span>05</span>THOUGHTLINES</button>
+<button type="button" data-panel="journey"><span>06</span>JOURNEY</button>
+<button type="button" data-panel="decision"><span>07</span>HUMAN DECISION</button>
+<button type="button" data-panel="centre"><span>08</span>SOVEREIGN CENTRE</button>
+<button type="button" data-panel="intelligence"><span>09</span>INTELLIGENCE</button>
+<button type="button" data-panel="assurance"><span>10</span>ASSURANCE</button>
+</div>
 </section>
 <section class="content"><div class="wrap">
 <div id="abc" class="kicker">The enduring relationship</div><h2 class="sectiontitle">QCG = ABC in the face of constant change.</h2>
 <p class="lede">FREEDOM is the enduring intent. Alignment, Balance and Communication are reciprocal, continuous capabilities of Humans &amp; Machines: maintaining coherence inwardly while enabling purposeful, human-governed action outwardly.</p>
-<div class="cards">
+<div class="abc-console" aria-labelledby="abc-toggle-title"><div class="kicker">Reciprocal ABC · Interactive conceptual model</div><h3 id="abc-toggle-title">One purpose. Two directions. Constant change.</h3><p>Choose how the same coherence principle responds to changing reality. This is a human-readable model, not automated decision-making or real operational telemetry.</p>
+<div class="abc-buttons" role="group" aria-label="ABC direction"><button type="button" data-abc="inward" aria-pressed="true">INWARD</button><button type="button" data-abc="outward" aria-pressed="false">OUTWARD</button><button type="button" data-abc="reciprocal" aria-pressed="false">RECIPROCAL</button></div>
+<div class="abc-message" id="abc-message" aria-live="polite">CHANGE → ABC → FREEDOM. Alignment, Balance and Communication maintain inward coherence under changing conditions.</div></div><div class="cards">
 <article class="card"><b>A / ALIGN</b><h3>Maintain direction.</h3><p>Bring purpose, people, decisions, resources and intelligent systems into coherent relation—even as circumstances change.</p></article>
 <article class="card"><b>B / BALANCE</b><h3>Manage tensions.</h3><p>Recognise capability, responsibility, risks, competing needs and opportunities. Challenge imbalances; preserve legitimate human authority.</p></article>
 <article class="card"><b>C / COMMUNICATE</b><h3>Build understanding.</h3><p>Enable, preserve, understand and coordinate communication across authorised human and machine channels, with feedback and provenance.</p></article>
@@ -51,6 +84,13 @@ dialog{border:1px solid #78baff;border-radius:20px;color:white;background:linear
 (function(){
 "use strict";
 var details={
+alignment:{title:"A · Alignment",text:"From enabling to mastery: maintain coherent direction in the face of change. Purpose, resources, decisions and machine capabilities must be understandable and subject to human authority.",items:["What is the legitimate purpose?","What has changed in the external world?","How do we test whether actions still serve FREEDOM?"]},
+balance:{title:"B · Balance",text:"From enabling to mastery: recognise and respond to tensions among opportunity, risk, capability, resources, safety, sovereignty and time.",items:["Distinguish evidence from interpretation","Consider alternatives and negative consequences","Adjust effort proportionately with human judgement"]},
+communicate:{title:"C · Communication",text:"From enabling to mastery: authorised, sovereign communication between humans and machines, from capture and provenance to understanding, coordination and verified outcomes.",items:["Enable and preserve with appropriate permissions","Link meaning to original evidence","Improve feedback and shared understanding"]},
+discovery:{title:"Discovery · Governed Ingress",text:"The private prototype has a bounded local discovery scan. The public Mothership demonstrates its purpose but does not scan your device or reach the internal register.",items:["Discover relevant source candidates","Reconcile identities without assuming equivalence","Preserve originals and human admission control"]},
+thoughtlines:{title:"Thoughtlines · From Quantity to Meaning",text:"The intent is to connect words, identities, evidence, relationships and human comprehension while distinguishing simple counts from proved understanding.",items:["Count with explicit scope and timestamps","Trace relationships to specific evidence","Challenge what numerical totals cannot establish"]},
+journey:{title:"Journey · Human Chronicle",text:"Our programme has a human history, a working engineering chronology, and a future vision; each must be evidenced and kept distinct.",items:["Respect the original shared human history","Preserve verbatim evidence separately from summaries","Treat proposed milestones as targets, not certified outcomes"]},
+decision:{title:"Human Decision · Q¹ → Q² → Q³",text:"Observe, analyse and propose are bounded machine capabilities. Consequential action requires legitimate human decision and proof of the result.",items:["Observe with provenance","Analyse with counter-interpretations","Propose transparently; never silently authorise"]},
 centre:{title:"Sovereign Centre",text:"The governing relationship of QCG: FREEDOM at the centre, ABC maintaining coherence as the world changes, and human authority over consequential decisions.",items:["Purpose and legitimate authority before machine action","Constitutional history, source evidence and interpretation kept distinct","One governed point of reference, not a single point of failure"]},
 intelligence:{title:"Living Intelligence",text:"The goal is a source-backed loop that can observe relevant change, reconcile evidence, test alternatives and inform independent human judgement.",items:["Observe before inferring","Distinguish recorded facts from interpretations","Challenge conclusions before proposing action"]},
 assurance:{title:"QCG Assurance",text:"The Mothership is only as trustworthy as the provenance, integrity, recovery and limits it can substantiate. Attractive indicators are not proof.",items:["Verify original evidence and content identities","Test independent recovery and three-copy continuity","Keep unresolved gaps and human authority visible"]},
@@ -59,6 +99,7 @@ basecamp:{title:"Base Camp & Launchpad",text:"Our bounded starting estate: prese
 var dlg=document.getElementById("stationDialog");var active=null;
 document.querySelectorAll("[data-panel]").forEach(function(b){b.addEventListener("click",function(){var d=details[b.getAttribute("data-panel")];if(!d)return;document.getElementById("modalTitle").textContent=d.title;document.getElementById("modalText").textContent=d.text;document.getElementById("modalList").replaceChildren.apply(document.getElementById("modalList"),d.items.map(function(t){var li=document.createElement("li");li.textContent=t;return li}));active=b;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")})});
 document.getElementById("closeDialog").addEventListener("click",function(){if(dlg.close)dlg.close();else dlg.removeAttribute("open")});
+var directions={inward:"CHANGE → ABC → FREEDOM. Alignment, Balance and Communication maintain inward coherence under changing conditions.",outward:"FREEDOM → ABC → CHANGE. Human intention directs governed effort outward; consequences return as new observations.",reciprocal:"CHANGE ⇄ ABC ⇄ FREEDOM. Inward coherence and outward human-governed action continually inform one another."};document.querySelectorAll("[data-abc]").forEach(function(b){b.addEventListener("click",function(){var k=b.getAttribute("data-abc");document.querySelectorAll("[data-abc]").forEach(function(e){e.setAttribute("aria-pressed",String(e===b))});document.getElementById("abc-message").textContent=directions[k]})});
 dlg.addEventListener("click",function(e){if(e.target===dlg){if(dlg.close)dlg.close();else dlg.removeAttribute("open")}});
 })();
 </script>
